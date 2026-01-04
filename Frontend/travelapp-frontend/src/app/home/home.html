@@ -1,0 +1,33 @@
+<div class="container mt-4">
+  <div class="text-center p-4 bg-primary text-white rounded">
+    <h1>{{ title }}</h1>
+    <p>{{ subtitle }}</p>
+  </div>
+
+  <div class="row mt-5">
+    <div class="col-md-4">
+      <div class="card p-3 shadow-sm">
+        <h3>✈️ Search Flights</h3>
+        <p>Find best flights and prices.</p>
+        <a routerLink="/flights" class="btn btn-primary w-100">View Flights</a>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card p-3 shadow-sm">
+        <h3>🧾 My Bookings</h3>
+        <p>Check and manage your previous bookings.</p>
+        <a routerLink="/bookings" class="btn btn-success w-100">View Bookings</a>
+      </div>
+    </div>
+    
+    <div class="col-md-4">
+      <div class="card p-3 shadow-sm">
+        <h3>🔐 Login / Register</h3>
+        <p>Create account or login to continue.</p>
+        <a routerLink="/login" class="btn btn-dark w-100">Login</a>
+        <a routerLink="/register" class="btn btn-outline-secondary w-100 mt-2">Register</a>
+      </div>
+    </div>
+  </div>
+</div>

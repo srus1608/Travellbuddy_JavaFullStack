@@ -1,0 +1,401 @@
+2025-12-26 13:17:42,487 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2025-12-26 13:21:51,442 [Worker-22: Update Maven projects configuration] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2025-12-26 13:21:53,678 [Worker-22: Update Maven projects configuration] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.travellapp:travelappbackend:0.0.1-SNAPSHOT @ C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\pom.xml.
+2025-12-26 13:21:54,993 [Worker-22: Update Maven projects configuration] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/main/java
+2025-12-26 13:21:54,995 [Worker-22: Update Maven projects configuration] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 13:21:55,003 [Worker-22: Update Maven projects configuration] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 13:21:55,010 [Worker-22: Update Maven projects configuration] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/test/java
+2025-12-26 13:21:55,012 [Worker-22: Update Maven projects configuration] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/test/resources
+2025-12-26 13:21:56,196 [Worker-22: Update Maven projects configuration] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0.00 sec, refresh facades takes 3.00 sec, update config takes 1.00 sec 
+2025-12-26 13:21:56,494 [Worker-22: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-12-26 13:21:56,521 [Worker-22: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 13:21:56,527 [Worker-22: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 13:24:17,530 [Worker-30: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-12-26 13:24:17,538 [Worker-30: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 13:24:17,548 [Worker-30: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 13:24:29,682 [Worker-28: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-12-26 13:24:29,703 [Worker-28: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 13:24:29,713 [Worker-28: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 13:26:13,125 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 13:26:13,153 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 13:26:13,161 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 13:26:29,300 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 13:26:29,312 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 13:26:29,322 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 13:26:50,293 [Worker-33: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 13:26:50,305 [Worker-33: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 13:26:50,313 [Worker-33: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 13:26:58,262 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 13:26:58,273 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 13:26:58,282 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 13:27:51,868 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 13:27:51,880 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 13:27:51,888 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 13:28:07,818 [Worker-33: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 13:28:07,840 [Worker-33: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 13:28:07,847 [Worker-33: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 13:28:30,082 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 13:28:30,094 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 13:28:30,101 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 13:28:43,077 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 13:28:43,088 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 13:28:43,095 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 13:29:27,252 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 13:29:27,263 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 13:29:27,270 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 13:29:46,736 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 13:29:46,748 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 13:29:46,756 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 13:30:28,663 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 13:30:28,674 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 13:30:28,680 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 13:30:45,906 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 13:30:45,922 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 13:30:45,928 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 13:35:23,326 [Worker-35: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.travellapp:travelappbackend:0.0.1-SNAPSHOT @ C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\pom.xml.
+2025-12-26 13:35:24,427 [Worker-35: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/com/mysql/mysql-connector-j/8.1.0/mysql-connector-j-8.1.0.pom
+2025-12-26 13:35:24,453 [Worker-35: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/com/mysql/mysql-connector-j/8.1.0/mysql-connector-j-8.1.0.pom
+2025-12-26 13:35:24,930 [Worker-35: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/com/mysql/mysql-connector-j/8.1.0/mysql-connector-j-8.1.0.jar
+2025-12-26 13:35:29,506 [Worker-35: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/com/mysql/mysql-connector-j/8.1.0/mysql-connector-j-8.1.0.jar
+2025-12-26 13:35:30,268 [Worker-35: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 13:35:30,270 [Worker-35: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 13:35:30,280 [Worker-35: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 13:35:31,152 [Worker-26: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/com/mysql/mysql-connector-j/8.1.0/mysql-connector-j-8.1.0-sources.jar
+2025-12-26 13:35:31,810 [Worker-35: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 13:35:31,845 [Worker-35: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 13:35:31,850 [Worker-35: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 13:35:35,010 [Worker-26: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/com/mysql/mysql-connector-j/8.1.0/mysql-connector-j-8.1.0-sources.jar
+2025-12-26 13:35:35,028 [Worker-26: Download sources and javadoc] INFO  o.e.m.j.internal.DownloadSourcesJob - Downloaded sources for com.mysql:mysql-connector-j:8.1.0
+2025-12-26 13:35:37,768 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-12-26 13:35:37,775 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 13:35:37,781 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 13:36:09,350 [Worker-35: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2025-12-26 13:36:09,804 [Worker-35: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.travellapp:travelappbackend:0.0.1-SNAPSHOT @ C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\pom.xml.
+2025-12-26 13:36:10,638 [Worker-35: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/main/java
+2025-12-26 13:36:10,639 [Worker-35: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 13:36:10,641 [Worker-35: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 13:36:10,642 [Worker-35: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/test/java
+2025-12-26 13:36:10,643 [Worker-35: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/test/resources
+2025-12-26 13:36:10,985 [Worker-35: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0.00 sec, refresh facades takes 1.00 sec, update config takes 0.00 sec 
+2025-12-26 13:36:11,374 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 13:36:11,408 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 13:36:11,417 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:09:05,000 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2025-12-26 19:22:16,460 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 19:22:16,495 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:22:16,506 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:24:32,008 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-12-26 19:24:32,015 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:24:32,019 [Worker-21: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:27:37,691 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-12-26 19:27:37,696 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:27:37,699 [Worker-26: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:27:50,749 [Worker-27: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2025-12-26 19:27:51,205 [Worker-27: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.travellapp:travelappbackend:0.0.1-SNAPSHOT @ C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\pom.xml.
+2025-12-26 19:27:51,910 [Worker-27: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/main/java
+2025-12-26 19:27:51,913 [Worker-27: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 19:27:51,914 [Worker-27: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 19:27:51,914 [Worker-27: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/test/java
+2025-12-26 19:27:51,915 [Worker-27: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/test/resources
+2025-12-26 19:27:52,190 [Worker-27: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0.00 sec, refresh facades takes 1.00 sec, update config takes 0.00 sec 
+2025-12-26 19:27:52,670 [Worker-25: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 19:27:52,687 [Worker-25: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:27:52,691 [Worker-25: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:32:20,190 [Worker-30: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 19:32:20,198 [Worker-30: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:32:20,203 [Worker-30: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:32:59,960 [Worker-33: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 19:32:59,982 [Worker-33: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:32:59,985 [Worker-33: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:33:51,532 [Worker-32: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 19:33:51,538 [Worker-32: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:33:51,558 [Worker-32: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:34:07,089 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 19:34:07,094 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:34:07,097 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:35:26,303 [Worker-33: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 19:35:26,311 [Worker-33: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:35:26,314 [Worker-33: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:35:35,221 [Worker-30: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 19:35:35,230 [Worker-30: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:35:35,233 [Worker-30: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:35:44,799 [Worker-30: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 19:35:44,803 [Worker-30: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:35:44,808 [Worker-30: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:41:20,046 [Worker-38: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.travellapp:travelappbackend:0.0.1-SNAPSHOT @ C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\pom.xml.
+2025-12-26 19:41:20,609 [Worker-38: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:41:20,610 [Worker-38: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:41:20,614 [Worker-38: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:41:22,120 [Worker-38: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 19:41:22,144 [Worker-38: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:41:22,149 [Worker-38: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:42:04,796 [Worker-38: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 19:42:04,807 [Worker-38: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:42:04,810 [Worker-38: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:42:23,123 [Worker-36: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 19:42:23,129 [Worker-36: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:42:23,133 [Worker-36: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:43:24,546 [Worker-33: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2025-12-26 19:43:24,778 [Worker-33: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.travellapp:travelappbackend:0.0.1-SNAPSHOT @ C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\pom.xml.
+2025-12-26 19:43:25,285 [Worker-33: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/main/java
+2025-12-26 19:43:25,286 [Worker-33: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 19:43:25,287 [Worker-33: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 19:43:25,287 [Worker-33: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/test/java
+2025-12-26 19:43:25,288 [Worker-33: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/test/resources
+2025-12-26 19:43:25,564 [Worker-33: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0.00 sec, refresh facades takes 0.00 sec, update config takes 0.00 sec 
+2025-12-26 19:43:25,874 [Worker-37: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 19:43:25,902 [Worker-37: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:43:25,907 [Worker-37: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:45:29,383 [Worker-41: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.travellapp:travelappbackend:0.0.1-SNAPSHOT @ C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\pom.xml.
+2025-12-26 19:45:29,981 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:45:29,982 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:45:29,985 [Worker-41: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:45:31,185 [Worker-40: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 19:45:31,200 [Worker-40: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:45:31,204 [Worker-40: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:46:00,366 [Worker-37: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2025-12-26 19:46:00,596 [Worker-37: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.travellapp:travelappbackend:0.0.1-SNAPSHOT @ C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\pom.xml.
+2025-12-26 19:46:01,073 [Worker-37: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/main/java
+2025-12-26 19:46:01,073 [Worker-37: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 19:46:01,075 [Worker-37: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 19:46:01,075 [Worker-37: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/test/java
+2025-12-26 19:46:01,076 [Worker-37: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/test/resources
+2025-12-26 19:46:01,291 [Worker-37: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0.00 sec, refresh facades takes 0.00 sec, update config takes 0.00 sec 
+2025-12-26 19:46:01,555 [Worker-33: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 19:46:01,567 [Worker-33: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:46:01,572 [Worker-33: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:53:16,845 [Worker-44: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 19:53:16,854 [Worker-44: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:53:16,858 [Worker-44: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:54:21,332 [Worker-45: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2025-12-26 19:54:21,555 [Worker-45: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.travellapp:travelappbackend:0.0.1-SNAPSHOT @ C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\pom.xml.
+2025-12-26 19:54:21,978 [Worker-45: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/main/java
+2025-12-26 19:54:21,978 [Worker-45: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 19:54:21,979 [Worker-45: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 19:54:21,979 [Worker-45: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/test/java
+2025-12-26 19:54:21,979 [Worker-45: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/test/resources
+2025-12-26 19:54:22,178 [Worker-45: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0.00 sec, refresh facades takes 0.00 sec, update config takes 0.00 sec 
+2025-12-26 19:54:22,549 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 19:54:22,568 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:54:22,573 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:57:51,164 [Worker-51: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 19:57:51,174 [Worker-51: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:57:51,177 [Worker-51: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:58:17,817 [Worker-53: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 19:58:17,826 [Worker-53: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:58:17,828 [Worker-53: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:58:33,830 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 19:58:33,836 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:58:33,839 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 19:59:06,444 [Worker-54: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 19:59:06,450 [Worker-54: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 19:59:06,453 [Worker-54: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:02:59,652 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:02:59,657 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:02:59,659 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:03:39,922 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:03:39,930 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:03:39,933 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:04:08,857 [Worker-57: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:04:08,869 [Worker-57: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:04:08,872 [Worker-57: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:04:26,489 [Worker-50: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2025-12-26 20:04:26,705 [Worker-50: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.travellapp:travelappbackend:0.0.1-SNAPSHOT @ C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\pom.xml.
+2025-12-26 20:04:27,149 [Worker-50: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/main/java
+2025-12-26 20:04:27,150 [Worker-50: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 20:04:27,151 [Worker-50: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 20:04:27,151 [Worker-50: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/test/java
+2025-12-26 20:04:27,152 [Worker-50: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/test/resources
+2025-12-26 20:04:27,364 [Worker-50: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0.00 sec, refresh facades takes 0.00 sec, update config takes 0.00 sec 
+2025-12-26 20:04:27,749 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:04:27,763 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:04:27,768 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:08:05,409 [Worker-59: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:08:05,417 [Worker-59: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:08:05,420 [Worker-59: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:08:27,605 [Worker-55: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:08:27,613 [Worker-55: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:08:27,616 [Worker-55: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:08:49,012 [Worker-59: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:08:49,020 [Worker-59: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:08:49,023 [Worker-59: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:12:13,323 [Worker-55: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:12:13,331 [Worker-55: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:12:13,334 [Worker-55: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:12:41,945 [Worker-60: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2025-12-26 20:12:42,197 [Worker-60: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.travellapp:travelappbackend:0.0.1-SNAPSHOT @ C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\pom.xml.
+2025-12-26 20:12:42,635 [Worker-60: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/main/java
+2025-12-26 20:12:42,636 [Worker-60: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 20:12:42,636 [Worker-60: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 20:12:42,637 [Worker-60: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/test/java
+2025-12-26 20:12:42,637 [Worker-60: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/test/resources
+2025-12-26 20:12:42,869 [Worker-60: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0.00 sec, refresh facades takes 0.00 sec, update config takes 0.00 sec 
+2025-12-26 20:12:43,181 [Worker-61: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:12:43,196 [Worker-61: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:12:43,199 [Worker-61: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:14:40,877 [Worker-61: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:14:40,888 [Worker-61: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:14:40,891 [Worker-61: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:17:01,038 [Worker-61: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:17:01,045 [Worker-61: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:17:01,048 [Worker-61: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:17:34,545 [Worker-61: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:17:34,552 [Worker-61: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:17:34,555 [Worker-61: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:17:42,552 [Worker-63: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:17:42,561 [Worker-63: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:17:42,563 [Worker-63: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:18:04,369 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:18:04,375 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:18:04,378 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:18:12,440 [Worker-61: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:18:12,454 [Worker-61: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:18:12,457 [Worker-61: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:19:10,252 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:19:10,258 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:19:10,262 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:19:19,244 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:19:19,249 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:19:19,252 [Worker-50: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:19:37,393 [Worker-62: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2025-12-26 20:19:37,634 [Worker-62: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.travellapp:travelappbackend:0.0.1-SNAPSHOT @ C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\pom.xml.
+2025-12-26 20:19:38,076 [Worker-62: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/main/java
+2025-12-26 20:19:38,077 [Worker-62: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 20:19:38,078 [Worker-62: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 20:19:38,078 [Worker-62: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/test/java
+2025-12-26 20:19:38,079 [Worker-62: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/test/resources
+2025-12-26 20:19:38,320 [Worker-62: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0.00 sec, refresh facades takes 0.00 sec, update config takes 0.00 sec 
+2025-12-26 20:19:38,702 [Worker-64: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:19:38,722 [Worker-64: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:19:38,727 [Worker-64: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:22:36,126 [Worker-6: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2025-12-26 20:25:26,834 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:25:26,861 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:25:26,865 [Worker-14: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:28:36,371 [Worker-24: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:28:36,378 [Worker-24: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:28:36,382 [Worker-24: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:29:14,630 [Worker-23: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:29:14,638 [Worker-23: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:29:14,642 [Worker-23: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:29:35,844 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:29:35,850 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:29:35,854 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:30:23,728 [Worker-24: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:30:23,741 [Worker-24: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:30:23,745 [Worker-24: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:30:36,239 [Worker-9: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2025-12-26 20:30:36,844 [Worker-9: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.travellapp:travelappbackend:0.0.1-SNAPSHOT @ C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\pom.xml.
+2025-12-26 20:30:37,552 [Worker-9: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/main/java
+2025-12-26 20:30:37,554 [Worker-9: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 20:30:37,555 [Worker-9: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 20:30:37,555 [Worker-9: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/test/java
+2025-12-26 20:30:37,556 [Worker-9: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/test/resources
+2025-12-26 20:30:37,821 [Worker-9: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0.00 sec, refresh facades takes 1.00 sec, update config takes 0.00 sec 
+2025-12-26 20:30:38,255 [Worker-24: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:30:38,281 [Worker-24: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:30:38,286 [Worker-24: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:31:02,179 [Worker-25: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:31:02,192 [Worker-25: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:31:02,197 [Worker-25: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:49:06,495 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:49:06,504 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:49:06,508 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:49:27,007 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:49:27,017 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:49:27,021 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:49:46,298 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:49:46,309 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:49:46,313 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:50:20,739 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:50:20,751 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:50:20,755 [Worker-9: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:50:53,791 [Worker-30: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2025-12-26 20:50:54,063 [Worker-30: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.travellapp:travelappbackend:0.0.1-SNAPSHOT @ C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\pom.xml.
+2025-12-26 20:50:54,638 [Worker-30: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/main/java
+2025-12-26 20:50:54,639 [Worker-30: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 20:50:54,639 [Worker-30: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 20:50:54,640 [Worker-30: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/test/java
+2025-12-26 20:50:54,640 [Worker-30: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/test/resources
+2025-12-26 20:50:54,873 [Worker-30: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0.00 sec, refresh facades takes 0.00 sec, update config takes 0.00 sec 
+2025-12-26 20:50:55,211 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:50:55,225 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:50:55,229 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:54:32,334 [Worker-28: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:54:32,343 [Worker-28: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:54:32,345 [Worker-28: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:54:50,959 [Worker-33: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:54:50,968 [Worker-33: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:54:50,972 [Worker-33: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:55:06,285 [Worker-32: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:55:06,290 [Worker-32: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:55:06,293 [Worker-32: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:55:20,278 [Worker-28: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:55:20,284 [Worker-28: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:55:20,289 [Worker-28: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 20:55:42,293 [Worker-33: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2025-12-26 20:55:42,552 [Worker-33: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.travellapp:travelappbackend:0.0.1-SNAPSHOT @ C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\pom.xml.
+2025-12-26 20:55:43,032 [Worker-33: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/main/java
+2025-12-26 20:55:43,033 [Worker-33: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 20:55:43,033 [Worker-33: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 20:55:43,033 [Worker-33: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/test/java
+2025-12-26 20:55:43,034 [Worker-33: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/test/resources
+2025-12-26 20:55:43,259 [Worker-33: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0.00 sec, refresh facades takes 0.00 sec, update config takes 0.00 sec 
+2025-12-26 20:55:43,618 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 20:55:43,636 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 20:55:43,641 [Worker-31: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 21:14:04,371 [Worker-36: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 21:14:04,383 [Worker-36: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 21:14:04,386 [Worker-36: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 21:14:33,487 [Worker-43: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 21:14:33,508 [Worker-43: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 21:14:33,514 [Worker-43: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 21:14:54,300 [Worker-35: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 21:14:54,316 [Worker-35: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 21:14:54,323 [Worker-35: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 21:15:10,930 [Worker-35: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2025-12-26 21:15:11,547 [Worker-35: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.travellapp:travelappbackend:0.0.1-SNAPSHOT @ C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\pom.xml.
+2025-12-26 21:15:12,459 [Worker-35: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/main/java
+2025-12-26 21:15:12,460 [Worker-35: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 21:15:12,462 [Worker-35: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 21:15:12,462 [Worker-35: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/test/java
+2025-12-26 21:15:12,463 [Worker-35: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/test/resources
+2025-12-26 21:15:12,962 [Worker-35: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0.00 sec, refresh facades takes 1.00 sec, update config takes 0.00 sec 
+2025-12-26 21:15:13,458 [Worker-36: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 21:15:13,488 [Worker-36: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 21:15:13,495 [Worker-36: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 21:24:33,480 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 21:24:33,502 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 21:24:33,507 [Worker-47: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 21:24:49,915 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 21:24:49,931 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 21:24:49,935 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 21:25:06,785 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 21:25:06,799 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 21:25:06,804 [Worker-48: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2025-12-26 21:26:32,438 [Worker-48: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2025-12-26 21:26:32,838 [Worker-48: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.travellapp:travelappbackend:0.0.1-SNAPSHOT @ C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\pom.xml.
+2025-12-26 21:26:33,612 [Worker-48: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/main/java
+2025-12-26 21:26:33,614 [Worker-48: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 21:26:33,615 [Worker-48: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/main/resources
+2025-12-26 21:26:33,615 [Worker-48: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /travelappbackend/src/test/java
+2025-12-26 21:26:33,617 [Worker-48: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /travelappbackend/src/test/resources
+2025-12-26 21:26:34,049 [Worker-48: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0.00 sec, refresh facades takes 1.00 sec, update config takes 0.00 sec 
+2025-12-26 21:26:34,446 [Worker-39: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2025-12-26 21:26:34,472 [Worker-39: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-12-26 21:26:34,481 [Worker-39: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2026-01-02 21:30:17,338 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2026-01-03 14:51:57,544 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2026-01-03 20:47:28,783 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2026-01-03 21:37:04,658 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2026-01-03 21:37:04,711 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-01-03 21:37:04,719 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2026-01-03 21:37:58,218 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2026-01-03 21:37:58,282 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-01-03 21:37:58,287 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2026-01-03 21:38:52,803 [Worker-28: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2026-01-03 21:38:52,819 [Worker-28: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-01-03 21:38:52,824 [Worker-28: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources
+2026-01-03 22:19:26,430 [Worker-38: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 2 resources from src\main\resources to target\classes
+2026-01-03 22:19:26,463 [Worker-38: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-01-03 22:19:26,468 [Worker-38: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\stalweka\OneDrive - Cisco\Desktop\TravellApp\Backend\travelappbackend.zip_expanded\travelappbackend\src\test\resources

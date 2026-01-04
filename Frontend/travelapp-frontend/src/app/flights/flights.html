@@ -1,0 +1,33 @@
+<div class="container mt-4">
+  <h3>Available Flights</h3>
+
+  <table class="table table-bordered table-striped mt-3">
+    <thead class="table-dark">
+      <tr>
+        <th>ID</th>
+        <th>Flight No</th>
+        <th>From</th>
+        <th>To</th>
+        <th>Airline</th>
+        <th>Fare</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let flight of flights">
+        <td>{{ flight.id }}</td>
+        <td>{{ flight.flightNumber }}</td>
+        <td>{{ flight.sourceCity }}</td>
+        <td>{{ flight.destinationCity }}</td>
+        <td>{{ flight.airline }}</td>
+        <td>₹{{ flight.fare }}</td>
+        <td>
+          <button class="btn btn-sm btn-success" (click)="bookFlight(flight.id)">
+            Book
+          </button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
