@@ -11,10 +11,7 @@ export class Bookings implements OnInit {
 
   bookings: any[] = [];
 
-  bookingData = {
-    flightId: '',
-    userId: 0
-  };
+  userId!: number;
 
   constructor(
     private bookingService: BookingsService,
@@ -23,33 +20,30 @@ export class Bookings implements OnInit {
   ) {}
 
   ngOnInit(): void {
-    // Get logged-in user
     const user = JSON.parse(localStorage.getItem('user') || '{}');
 
     if (!user.id) {
-      // Redirect to login if not logged in
       this.router.navigate(['/login']);
       return;
     }
 
-    this.bookingData.userId = user.id;
+    this.userId = user.id;
 
-    // Get flightId from query params if coming from flights page
+    // Load existing bookings
+    this.loadUserBookings();
+
+    // Auto-book when redirected from flights page
     this.route.queryParams.subscribe(params => {
-      const flightId = params['flightId'];
+      const flightId = Number(params['flightId']);
       if (flightId) {
-        this.bookingData.flightId = flightId;
-        this.addBooking(); // Auto-book the flight
+        this.bookFlight(flightId);
       }
     });
-
-    // Load user's existing bookings
-    this.loadUserBookings(user.id);
   }
 
-  loadUserBookings(userId: number) {
-    this.bookingService.getUserBookings(userId).subscribe({
-      next: (data: any) => {
+  loadUserBookings() {
+    this.bookingService.getUserBookings(this.userId).subscribe({
+      next: data => {
         this.bookings = data;
       },
       error: () => {
@@ -58,17 +52,12 @@ export class Bookings implements OnInit {
     });
   }
 
-  addBooking() {
-    if (!this.bookingData.flightId) {
-      alert('No flight selected to book!');
-      return;
-    }
-
-    this.bookingService.addBooking(this.bookingData).subscribe({
+  bookFlight(flightId: number) {
+    this.bookingService.addBooking(flightId).subscribe({
       next: () => {
         alert('Booking Successful!');
-        this.loadUserBookings(this.bookingData.userId); // refresh table
-        this.bookingData.flightId = ''; // reset after booking
+        this.loadUserBookings();
+        this.router.navigate(['/bookings']); // remove query param
       },
       error: () => {
         alert('Booking Failed');

@@ -6,22 +6,24 @@ import { Observable } from 'rxjs';
   providedIn: 'root'
 })
 export class BookingsService {
+
   private baseUrl = 'http://localhost:8080/api/bookings';
 
   constructor(private http: HttpClient) {}
 
-  // Book a flight
-  addBooking(data: any): Observable<any> {
-    return this.http.post(this.baseUrl, data);
-  }
-
-  // Get all bookings
-  getBookings(): Observable<any[]> {
-    return this.http.get<any[]>(this.baseUrl);
-  }
-
-  // ✅ Get bookings by user
   getUserBookings(userId: number): Observable<any[]> {
     return this.http.get<any[]>(`${this.baseUrl}/user/${userId}`);
+  }
+
+  addBooking(flightId: number): Observable<any> {
+    const user = JSON.parse(localStorage.getItem('user') || '{}');
+
+    const payload = {
+      userId: user.id,
+      passengerName: user.name,
+      flightId: flightId
+    };
+
+    return this.http.post(this.baseUrl, payload);
   }
 }

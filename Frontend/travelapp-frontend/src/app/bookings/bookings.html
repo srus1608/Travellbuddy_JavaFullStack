@@ -1,33 +1,31 @@
 <div class="container mt-4">
-  <h3 class="text-center mb-3">My Bookings</h3>
+  <h2 class="mb-3">My Bookings</h2>
 
-  <!-- Table showing all booked flights -->
-  <table class="table table-bordered table-striped">
-    <thead class="table-dark">
+  <!-- No bookings message -->
+  <div *ngIf="bookings.length === 0" class="alert alert-info">
+    No bookings yet
+  </div>
+
+  <!-- Bookings Table -->
+  <table *ngIf="bookings.length > 0" class="table table-bordered">
+    <thead>
       <tr>
         <th>#</th>
+        <th>Passenger Name</th>
         <th>Flight Number</th>
-        <th>Airline</th>
         <th>Source</th>
         <th>Destination</th>
         <th>Fare</th>
-        <th>Departure</th>
-        <th>Arrival</th>
       </tr>
     </thead>
     <tbody>
       <tr *ngFor="let booking of bookings; let i = index">
         <td>{{ i + 1 }}</td>
-        <td>{{ booking.flight.flightNumber }}</td>
-        <td>{{ booking.flight.airline }}</td>
-        <td>{{ booking.flight.sourceCity }}</td>
-        <td>{{ booking.flight.destinationCity }}</td>
-        <td>{{ booking.flight.fare }}</td>
-        <td>{{ booking.flight.departureTime | date:'short' }}</td>
-        <td>{{ booking.flight.arrivalTime | date:'short' }}</td>
-      </tr>
-      <tr *ngIf="bookings.length === 0">
-        <td colspan="8" class="text-center">No bookings yet</td>
+        <td>{{ booking?.passengerName }}</td>
+        <td>{{ booking?.flightNumber }}</td>
+        <td>{{ booking?.sourceCity }}</td>
+        <td>{{ booking?.destinationCity }}</td>
+        <td>{{ booking?.fare }}</td>
       </tr>
     </tbody>
   </table>

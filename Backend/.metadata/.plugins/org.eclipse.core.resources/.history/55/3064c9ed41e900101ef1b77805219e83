@@ -1,0 +1,39 @@
+package com.travellapp.service;
+
+import com.travellapp.model.Booking;
+import com.travellapp.model.Flight;
+import com.travellapp.repository.BookingRepository;
+import com.travellapp.repository.FlightRepository;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import java.util.List;
+
+@Service
+public class BookingService {
+
+    @Autowired
+    private BookingRepository bookingRepository;
+
+    @Autowired
+    private FlightRepository flightRepository;
+
+    public Booking addBooking(Booking booking) {
+
+        // fetch flight using flightId
+        Flight flight = flightRepository.findById(booking.getFlightId())
+                .orElseThrow(() -> new RuntimeException("Flight not found"));
+
+        // populate booking details from flight
+        booking.setFlightNumber(flight.getFlightNumber());
+        booking.setSourceCity(flight.getSourceCity());
+        booking.setDestinationCity(flight.getDestinationCity());
+        booking.setFare(flight.getFare());
+
+        return bookingRepository.save(booking);
+    }
+
+    public List<Booking> getBookingsByUserId(Long userId) {
+        return bookingRepository.findByUserId(userId);
+    }
+}
